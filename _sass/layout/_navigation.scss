@@ -205,7 +205,9 @@
   }
 
   .visible-links {
+    /* stays shrink-to-fit: the greedy nav script measures its width */
     display: table;
+    margin-left: auto;
 
     li {
       display: table-cell;
@@ -271,6 +273,11 @@
                 transform: scaleX(1); /* reveal*/
       }
     }
+  }
+
+  /* leave room for the menu button when links have collapsed into it */
+  &:has(> .greedy-nav__toggle:not(.hidden)) .visible-links {
+    margin-right: 3rem;
   }
 
   .hidden-links {
