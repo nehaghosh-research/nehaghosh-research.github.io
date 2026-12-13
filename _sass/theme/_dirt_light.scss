@@ -55,9 +55,3 @@ $sidebar-screen-min-width   : 1024px;
 footer {
   color: #{$text};
 }
-
-// Do not change the color of the social icons in the feed icons
-.page__footer-follow .social-icons i:not(.fa-rss-square),
-.page__footer-follow .social-icons .svg-inline--fa:not(.fa-rss-square) {
-  color: inherit;
-}
