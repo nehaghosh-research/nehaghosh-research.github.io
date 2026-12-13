@@ -12,3 +12,6 @@ end
 
 gem 'kramdown', '>= 2.5'
 gem 'kramdown-parser-gfm'
+
+# Windows has no system timezone database
+gem 'tzinfo-data', platforms: [:windows]

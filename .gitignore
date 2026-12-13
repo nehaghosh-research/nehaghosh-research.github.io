@@ -1,6 +1,7 @@
 # Ignore the contents of the _site directory and other cache directories
 _site/
 .sass-cache/
+.jekyll-cache/
 
 # Ignore the directory for local files during development
 local/
@@ -9,11 +10,11 @@ local/
 Gemfile.lock
 
 # Ignore files created by npm
-node_modules
+node_modules/
 package-lock.json
 
 # Ignore the vendor file at root level and bundle for alternative installation
-/vendor/
+vendor/
 .bundle/
 
 # Ignore folders related to IDEs

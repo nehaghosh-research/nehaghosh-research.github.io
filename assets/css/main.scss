@@ -13,7 +13,6 @@
 
     "themes",
     "theme/{{ site.site_theme | default: 'default' | append: '_light' }}",
-    "theme/{{ site.site_theme | default: 'default' | append: '_dark' }}",
 
     "include/mixins",
     "vendor/susy/susy",
@@ -36,3 +35,13 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+// Always render in light mode
+:root { color-scheme: light; }
+
+// Project figures
+.project-figure { margin: 1.5em 0; display: block; }
+.project-figure img { display: block; max-width: 100%; height: auto; margin: 0 auto; border: 1px solid #ddd; border-radius: 4px; }
+.project-figure video { display: block; width: 100%; max-width: 100%; height: auto; border-radius: 8px; }
+.project-figure figcaption { margin-top: 0.5em; text-align: center; font-size: 0.75em; }
+.author__email { font-size: 1.25em; }
