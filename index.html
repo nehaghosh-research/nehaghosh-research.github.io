@@ -97,6 +97,7 @@
         <p class="meta">NYU ECE-GY 9463 Advanced Hardware Design · Mar 2026 – May 2026</p>
         <p>A four-stage pipelined core in SystemVerilog that evaluates a cubic polynomial with single-cycle throughput. It retains full 64-bit precision to prevent double-truncation errors, takes coefficients through an AXI4-Lite slave register bank with atomic write handshaking, and outputs saturated and overflow-diagnostic results simultaneously.</p>
         <p class="tags">SystemVerilog · AXI4-Lite · Pipelined digital design</p>
+        <p class="more"><a href="https://github.com/nehaghosh-research/variable-arithmetic-core/tree/main/labs/project">GitHub repository</a></p>
       </div>
     </article>
 
@@ -109,7 +110,7 @@
         <p class="meta">NYU ECE-GY 9413 Parallel and Customized Computer Architecture · Jan 2026 – May 2026</p>
         <p>Optimized the negacyclic NTT with fused JIT kernels, reaching 1,259 Mcoeff/s on an RTX 4060, and a SumCheck prover with Montgomery multiplication and linear extrapolation, reaching 410 Mpts/s. Variants that did not help under benchmarking were rejected. I hypothesize that L2-cache residency explains the NTT throughput drop beyond 2<sup>17</sup>. Alongside, I critiqued two to three architecture papers each week.</p>
         <p class="tags">JAX · Python · XLA/JIT · NVIDIA RTX 4060 (WSL2)</p>
-        <p class="more"><a href="images/projects/ntt-gpu-latency-heatmap.png">NTT latency</a> / <a href="images/projects/ntt-gpu-throughput-heatmap.png">NTT throughput</a> / <a href="images/projects/sumcheck-latency-throughput-vs-size.png">SumCheck scaling</a> / <a href="images/projects/sumcheck-runtime-by-expression.png">SumCheck runtime</a></p>
+        <p class="more"><a href="https://github.com/nehaghosh-research/jax-zkp-kernels">GitHub repository</a> / <a href="images/projects/ntt-gpu-latency-heatmap.png">NTT latency</a> / <a href="images/projects/ntt-gpu-throughput-heatmap.png">NTT throughput</a> / <a href="images/projects/sumcheck-latency-throughput-vs-size.png">SumCheck scaling</a> / <a href="images/projects/sumcheck-runtime-by-expression.png">SumCheck runtime</a></p>
       </div>
     </article>
 
@@ -124,6 +125,20 @@
         <p class="meta">NYU ROB-GY 6323 Reinforcement Learning and Optimal Control · Team of two · Nov 2025 – Dec 2025</p>
         <p>Trained an omnidirectional velocity-tracking policy for the Unitree Go2 with PPO across 4,096 parallel environments. We implemented rewards for posture, foot clearance, action smoothness, torque regularization and a Raibert-heuristic trot gait, randomized actuator friction per episode to model sim-to-real gaps, and monitored rewards and terminations in TensorBoard.</p>
         <p class="tags">Isaac Lab · PPO (RSL-RL) · PyTorch · Unitree Go2</p>
+        <p class="more"><a href="https://github.com/nehaghosh-research/go2-locomotion-isaaclab">GitHub repository</a></p>
+      </div>
+    </article>
+
+    <article class="row" id="fruit-ninja">
+      <div class="media">
+        <a href="images/projects/fruit-ninja.gif"><img src="images/projects/fruit-ninja.gif" alt="Simulated UR10e arm swinging to intercept thrown fruit in MuJoCo" width="480" height="270"></a>
+      </div>
+      <div>
+        <h3>3D Fruit Ninja: Intercepting Ballistic Targets with a UR10e Arm in MuJoCo</h3>
+        <p class="meta">Simulation and controller-tuning study · Oct 2025 – Dec 2025</p>
+        <p>Simulated a UR10e arm intercepting six targets on deterministic ballistic arcs. I implemented differential-IK control aimed at a predicted intercept point with gravity compensation, tuned per-target lead times, and fixed fast-target failures with damped least-squares IK and feedforward. Frontier LLMs failed to propose working parameters, which motivates an <a href="#publications">ongoing evaluation</a>.</p>
+        <p class="tags">MuJoCo · UR10e · Differential IK · Python · NumPy</p>
+        <p class="more"><a href="https://github.com/nehaghosh-research/3d-fruit-ninja-simulation">GitHub repository</a></p>
       </div>
     </article>
   </section>
